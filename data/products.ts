@@ -1,0 +1,1 @@
+export const PRODUCTS = [{id: "1", name: "Classic White Tee", price: 49.99, description: "Premium", category: "T-Shirts"}, {id: "2", name: "Black Crew", price: 59.99, description: "Crew", category: "Sweaters"}, {id: "3", name: "Jeans", price: 89.99, description: "Denim", category: "Pants"}]

@@ -1,0 +1,1 @@
+"use client"; import { create } from "zustand"; export const useCart = create(set => ({cart: [], addToCart: (p) => set(s => ({cart: [...s.cart, p]}))}))

@@ -1,0 +1,1 @@
+"use client"; import { useCart } from "@/hooks/useCart"; export default function Cart() { const { cart } = useCart(); return <div><h1>Cart</h1>{cart.length === 0 ? <p>Empty</p> : <div>{cart.map(item => <div key={item.id}>{item.name}</div>)}</div>}</div>; }

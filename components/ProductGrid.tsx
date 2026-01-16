@@ -1,0 +1,1 @@
+"use client"; import { PRODUCTS } from "@/data/products"; export default function ProductGrid() { return <div className="grid grid-cols-1 md:grid-cols-3 gap-8 p-8"><h2 className="col-span-full text-3xl font-bold mb-8">Products</h2>{PRODUCTS.map(p => <div key={p.id} className="border rounded p-4"><h3 className="font-bold text-lg">{p.name}</h3><p>${p.price}</p></div>)}</div>; }

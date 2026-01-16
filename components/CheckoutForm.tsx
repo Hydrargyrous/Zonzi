@@ -1,0 +1,1 @@
+"use client"; export default function CheckoutForm({total}) { return <form><button type="submit">Pay ${total}</button></form>; }
